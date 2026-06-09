@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Tiago 👋
 
-<!--
-**TiagoPBlaszcyk/TiagoPBlaszcyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Engineer with 5+ years of experience building enterprise and government systems using .NET, Angular and SQL Server.
 
-Here are some ideas to get you started:
+## Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enterprise Application Integration (EAI)
+- Software Architecture
+- Artificial Intelligence and Machine Learning
+- Government Systems
+- ERP Integration
+
+## Technologies
+
+- C#
+- .NET
+- ASP.NET Core
+- Angular
+- SQL Server
+- Azure
+- Hangfire
+- SignalR
+
+## Current Learning
+
+Postgraduate Specialization in Artificial Intelligence and Machine Learning.
